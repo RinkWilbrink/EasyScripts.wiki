@@ -9,7 +9,7 @@ Yes, Easy Scripts is available on the Unity Asset store for FREE, you can downlo
 
 ### Purpose of this Tool
 The purpose of this tool is to make the life of a programmer just a little bit easier,
-By being able to quickly create a new script that from a template can speed up your work flow by quite a lot, especially if you need all kinds of different types of scripts.
+By being able to quickly create a new script from a template, can speed up your work flow by quite a lot, especially if you need all kinds of different types of scripts.
 
 ### Why Did i make it
 I made this tool because I have to change the layout of each script I create in Unity the normal way,
