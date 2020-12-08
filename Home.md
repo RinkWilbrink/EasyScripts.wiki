@@ -3,7 +3,7 @@
 In this wiki you will be able to find all kinds of information like how-to's, updates and much more
 
 ### Asset Store Link
-Yes, Easy Scripts is available on the Unity Asset store for FREE, you can download it using the link below
+Yes, Easy Scripts is available on the Unity Asset store for FREE, you can download it using the link below and while you are there I would really apreciate it if you left a review with your opinion and or some more features that you think would make the tool even better.
 
 [Asset Store Link](https://assetstore.unity.com/packages/tools/gui/easy-scripts-template-to-script-tool-155636)
 
